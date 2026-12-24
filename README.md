@@ -10,7 +10,7 @@ Original world, characters, art and music. Every mesh, texture, sound and note i
 
 ## Run
 
-Download [iron-vesper-6.exe](https://github.com/mokocchi7/iron-vesper/raw/main/iron-vesper-6.exe).
+Download [iron-vesper-7.exe](https://github.com/mokocchi7/iron-vesper/raw/main/iron-vesper-7.exe).
 
 Windows 10/11, 64-bit: double-click `iron-vesper.exe`. On the first start it installs itself to `%LOCALAPPDATA%\IronVesper` and puts an *Iron Vesper* shortcut on the desktop; after that the downloaded file can be deleted. The first seconds are spent generating the 10 x 10 km battlefield. The executable is not signed, so SmartScreen may ask: *More info > Run anyway*.
 
@@ -53,9 +53,23 @@ Near misses and hits fill **resonance**, which Sunfall spends completely; it fil
 
 Flak bursts anywhere from about 250 m to 3000 m. Six missions, then Endless War. Four skies: Last Light, Cold Morning, Stormfront, Night Raid. At night both sides fire coloured tracers (red enemy, green friendly), parachute flares light the trenches and searchlights hunt for you.
 
-## If it runs slowly
+## Heat, fan noise and speed
 
-Turn on *Show FPS*. The line shows frame rate, GPU time per frame, the internal resolution in percent, and what the GPU time was spent on (world, clouds, effects, post). Resolution rises again by itself as soon as there is GPU time to spare. The game already lowers that resolution (down to 50%) to hold 60 fps; if that is not enough, set *Graphics* to Low, which also shortens the grass radius and simplifies the clouds. On a laptop, plug in the charger. *Extreme* renders above native resolution (130%) with denser clouds, grass and forests; use it only if the percentage stays near 130. Contact shadows are drawn on High and above. To force a backend, start it with `WGPU_BACKEND=dx12` or `WGPU_BACKEND=vulkan`.
+*Power* in the menu decides how hard the graphics chip works:
+
+| Power | Frame rate | Internal resolution |
+|---|---|---|
+| Cool (default) | limited to about 60 fps, in step with the screen | up to 67% (70% on Extreme) |
+| Balanced | limited to about 60 fps, in step with the screen | up to 100% |
+| Maximum | as fast as the screen refreshes | up to 100% |
+
+"In step with the screen" means a whole fraction of its refresh rate: 60 on a 60, 120 or 240 Hz screen, 72 on 144 Hz, 55 on 165 Hz. The pause menu runs at 30 fps and the window in the background at 15 fps in every mode.
+
+The game draws fewer pixels than the screen has and rebuilds the full picture from the last frames, so a percentage below 100 is normal and intended. When a frame takes too long the resolution drops, down to 50%, and rises again as soon as there is time to spare.
+
+*Show FPS* adds a line at the top right: frame rate, GPU time per frame, internal resolution, *Graphics* / *Power*, and what the GPU time was spent on: `world` (ground, people, planes, shadows), `cloud` (clouds and putting the picture together), `fx` (magic, bullets, explosions), `post` (rebuilding the picture, glow, colour, sharpening).
+
+If it still runs slowly, set *Graphics* to Low, which also shortens the grass radius and simplifies the clouds, and plug in the charger. To force a backend, start it with `WGPU_BACKEND=dx12` or `WGPU_BACKEND=vulkan`.
 
 ## Licences
 
