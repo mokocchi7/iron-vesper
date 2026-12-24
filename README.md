@@ -10,15 +10,23 @@ Original world, characters, art and music. Every mesh, texture, sound and note i
 
 ## Run
 
-Download [iron-vesper-7.exe](https://github.com/mokocchi7/iron-vesper/raw/main/iron-vesper-7.exe).
+**Windows:** [iron-vesper-7.exe](https://github.com/mokocchi7/iron-vesper/raw/main/iron-vesper-7.exe)   **Mac:** [IronVesper-mac.zip](https://github.com/mokocchi7/iron-vesper/raw/main/IronVesper-mac.zip)
 
 Windows 10/11, 64-bit: double-click `iron-vesper.exe`. On the first start it installs itself to `%LOCALAPPDATA%\IronVesper` and puts an *Iron Vesper* shortcut on the desktop; after that the downloaded file can be deleted. The first seconds are spent generating the 10 x 10 km battlefield. The executable is not signed, so SmartScreen may ask: *More info > Run anyway*.
 
 Needs a Vulkan or DirectX 12 GPU (Intel Iris Xe or better) with an up-to-date driver. Settings live in `%APPDATA%\iron-vesper.cfg`.
 
+### Mac
+
+Mac (Apple silicon or Intel, macOS 11 or newer): download [IronVesper-mac.zip](https://github.com/mokocchi7/iron-vesper/raw/main/IronVesper-mac.zip), double-click it and move *Iron Vesper* to Applications. This build is new and has not been tried on a real Mac yet.
+
+It is not signed by a registered Apple developer, so macOS stops the first start. Open it once, close the message, then go to *System Settings > Privacy & Security*, scroll down and press *Open Anyway*. On macOS 14 and older, right-click the app and choose *Open*. This is needed only once.
+
+A mouse is strongly recommended. The Mac version does not update itself: download it again for a newer one. Settings live in `~/Library/Application Support/Iron Vesper`.
+
 ## Updates
 
-Each start looks for a newer version in https://github.com/mokocchi7/iron-vesper, checks its SHA-256 hash and installs it. The menu shows the version at the top right. Without a connection the installed version starts as usual. To uninstall, delete the folder and the shortcut.
+On Windows, each start looks for a newer version in https://github.com/mokocchi7/iron-vesper, checks its SHA-256 hash and installs it. The menu shows the version at the top right. Without a connection the installed version starts as usual. To uninstall, delete the folder and the shortcut.
 
 ## Controls
 
