@@ -10,7 +10,7 @@ Original world, characters, art and music. Every mesh, texture, sound and note i
 
 ## Run
 
-**Windows:** [iron-vesper-9.exe](https://github.com/mokocchi7/iron-vesper/raw/main/iron-vesper-9.exe)   **Mac:** [IronVesper-mac.zip](https://github.com/mokocchi7/iron-vesper/raw/main/IronVesper-mac.zip)
+**Windows:** [iron-vesper-10.exe](https://github.com/mokocchi7/iron-vesper/raw/main/iron-vesper-10.exe)   **Mac:** [IronVesper-mac.zip](https://github.com/mokocchi7/iron-vesper/raw/main/IronVesper-mac.zip)
 
 Windows 10/11, 64-bit: double-click `iron-vesper.exe`. On the first start it installs itself to `%LOCALAPPDATA%\IronVesper` and puts an *Iron Vesper* shortcut on the desktop; after that the downloaded file can be deleted. The first seconds are spent generating the 10 x 10 km battlefield. The executable is not signed, so SmartScreen may ask: *More info > Run anyway*.
 
@@ -103,7 +103,7 @@ You can hide too, but they do not make it easy:
 - **G** raises the veil. It costs aether, more the faster you fly, and drops when you shoot.
 - The bar under the crosshair shows how far they are from finding you, or how close you are to losing them. Low, slow, among trees, in smoke, in snow or at night you are hard to see. Afterburn, height and gunfire give you away.
 - To lose pursuers, break their line of sight and stay out of it for about fifteen seconds. They keep shooting at the last place they saw you and search there.
-- Land and stand still with the veil up, and you put on a leaf cape. Next to guns and tanks you are one more shape under a net, in a crowd of soldiers one more coat.
+- Land and stand still with the veil up, and you put on a leaf cape, white in the snow and sand-coloured in the desert. Next to guns and tanks you are one more shape under a net, in a crowd of soldiers one more coat.
 
 ## Heat, fan noise and speed
 
