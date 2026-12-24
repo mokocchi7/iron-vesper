@@ -10,7 +10,7 @@ Original world, characters, art and music. Every mesh, texture, sound and note i
 
 ## Run
 
-**Windows:** [iron-vesper-7.exe](https://github.com/mokocchi7/iron-vesper/raw/main/iron-vesper-7.exe)   **Mac:** [IronVesper-mac.zip](https://github.com/mokocchi7/iron-vesper/raw/main/IronVesper-mac.zip)
+**Windows:** [iron-vesper-8.exe](https://github.com/mokocchi7/iron-vesper/raw/main/iron-vesper-8.exe)   **Mac:** [IronVesper-mac.zip](https://github.com/mokocchi7/iron-vesper/raw/main/IronVesper-mac.zip)
 
 Windows 10/11, 64-bit: double-click `iron-vesper.exe`. On the first start it installs itself to `%LOCALAPPDATA%\IronVesper` and puts an *Iron Vesper* shortcut on the desktop; after that the downloaded file can be deleted. The first seconds are spent generating the 10 x 10 km battlefield. The executable is not signed, so SmartScreen may ask: *More info > Run anyway*.
 
@@ -43,7 +43,7 @@ On Windows, each start looks for a newer version in https://github.com/mokocchi7
 | V | Sabre rush at the target in front |
 | X | Phantom, a decoy that draws fire |
 | C | Overclock, slows the world |
-| R | Sunfall, at full resonance: 2.8 seconds of focus, one long-range shot that splits into 32 shards in the air while its core detonates over the target |
+| R | Sunfall, at full resonance: seven seconds of focus while Vesper speaks a five-line incantation and every line opens a greater dial, then one long-range shot that splits into 32 shards in the air while its core detonates over the target |
 | Tab | Switch target |
 | Esc / F11 | Pause / fullscreen |
 
@@ -60,6 +60,12 @@ Near misses and hits fill **resonance**, which Sunfall spends completely; it fil
 | 3000 m + | Thin air: aether returns slowly |
 
 Flak bursts anywhere from about 250 m to 3000 m. Six missions, then Endless War. Four skies: Last Light, Cold Morning, Stormfront, Night Raid. At night both sides fire coloured tracers (red enemy, green friendly), parachute flares light the trenches and searchlights hunt for you.
+
+## The front line
+
+The war below is a real line that moves. The front is sixteen sectors long, each with six dug trenches in depth. A sector stays quiet until one side has the upper hand; then come a barrage, whistles and star shells (blue ours, red theirs), and a wave of infantry and tanks goes over the top behind smoke. It either breaks and runs home, or takes the trench: the men stay there, the flags change, guns that were overrun are lost, and the other side digs in one line back.
+
+Left alone the front swings to and fro. You decide where it breaks: every rifleman, tank, gun and nest you destroy counts in that sector, and so do missions and tanks that get past you. The map above the vitals shows enemy ground in red and ours in blue; the bar shows how likely the nearest assault is to succeed.
 
 ## Heat, fan noise and speed
 
