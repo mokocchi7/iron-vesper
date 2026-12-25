@@ -10,7 +10,7 @@ Original world, characters, art and music. Every mesh, texture and sound effect 
 
 ## Run
 
-**Windows:** [iron-vesper-16.exe](https://github.com/mokocchi7/iron-vesper/raw/main/iron-vesper-16.exe)   **Mac:** [IronVesper-mac.zip](https://github.com/mokocchi7/iron-vesper/raw/main/IronVesper-mac.zip)
+**Windows:** [iron-vesper-17.exe](https://github.com/mokocchi7/iron-vesper/raw/main/iron-vesper-17.exe)   **Mac:** [IronVesper-mac.zip](https://github.com/mokocchi7/iron-vesper/raw/main/IronVesper-mac.zip)
 
 Windows 10/11, 64-bit: double-click `iron-vesper.exe`. On the first start it installs itself to `%LOCALAPPDATA%\IronVesper` and puts an *Iron Vesper* shortcut on the desktop; after that the downloaded file can be deleted. The first seconds are spent generating the 10 x 10 km battlefield. The executable is not signed, so SmartScreen may ask: *More info > Run anyway*.
 
@@ -39,11 +39,12 @@ On Windows, each start looks for a newer version in https://github.com/mokocchi7
 | Left mouse | Needles, rapid fire, 1.2 km |
 | Right mouse, hold and release | Longshot: the rings become a scope, two seconds of focus, then release for a piercing round that reaches 4.8 km and wrecks a wide circle where it lands. Two seconds of rest between shots. The mages of your flight aim with you and fire at the same spot |
 | Q / E | Snap dash, the escape: a dead stop, then a launch left or right of your line of sight, briefly untouchable. Free. It leaves a phantom behind that draws fire for three seconds |
-| V | Sabre rush, the attack: up to 700 m straight at the target, through its shield, then on to the next, four at most. Two seekers go out with it |
-| C | Overclock, slows the world |
+| V | Sabre rush, the attack: a breath of wind-up, then up to 520 m straight at the marked target and through it, and on to one more if it stands within 240 m. The cut opens a beat later. Three seconds between rushes, counted down over the key |
 | R | Sunfall, at full resonance: four spoken verses, one magic circle to each verse, drawn on the beat while the view draws back; then one long-range shot that splits into 32 shards while its core detonates over the target |
 | Tab | Switch target |
 | Esc / F11 | Pause / fullscreen |
+
+The camera follows the action: it swings out beside her for the sabre, comes round in front as Sunfall begins, and leans into dashes, wall kicks and afterburn. Your aim never moves with it.
 
 Near misses and hits fill **resonance**, which Sunfall spends completely; it fills slowly and not at all while a Sunfall is in the air. You can steer while focusing, take a quarter of the damage, and get a full barrier back when it lands. Longshot kills beyond 900 m pay a bonus. The barrier recharges after three seconds without a hit; the body only heals between missions. Aether powers everything and returns when you stop burning it.
 
@@ -72,16 +73,46 @@ Flak bursts anywhere from about 250 m to 3000 m. Four skies: Last Light, Cold Mo
 | Flak carrier | 1400 m | |
 | Tank | gun 1700 m, machine guns 750 m | 3200 m on the ground |
 | Gun truck | 620 m | |
+| Armoured car | 750 m | |
+| Flak lorry | 1400 m | |
+| Land cruiser | flak and machine guns on every side | main guns at tanks and trenches |
+| Siege howitzer, rocket battery | do not aim at you, but the blast hurts | trenches |
 | Armoured train | turrets 1700 m, flak wagon 1000 m | 3200 m on the ground |
 | Fighter | fires inside 720 m, hunts from 2600 m | |
+| Triplane | fires inside 460 m, turns inside anybody | |
+| Interceptor | fires inside 900 m, from above | |
+| Heavy fighter | cannon and rear gun, inside 1000 m | |
+| Rocket fighter | salvoes inside 880 m | |
+| Armoured attacker | rear gun 560 m | cannon 950 m and rockets 700 m at tanks and guns |
 | Heavy bomber | gunners 800 to 900 m | bombs what lies below |
 | Dive bomber | rear gun 500 m | |
-| Airship | turrets 1500 m, flak 2400 m | |
+| Flying citadel | machine guns 1450 m, heavy flak 2700 m | shells 4200 m at the ground |
 | Aerial mage, Rook | 1100 m, heavy hex 700 m, hunt from 4500 m | |
 | Command post | 800 m | |
 | Fortress | machine guns 1000 m, flak 2400 m | |
 | Field gun, railway gun, shore battery | do not aim at you, but the blast hurts | trenches and ships |
-| **You** | needles 1200 m, seekers 1000 m, sabre rush 700 m, longshot 4800 m | |
+| **You** | needles 1200 m, seekers 1000 m, sabre rush 520 m, longshot 4800 m | |
+
+## In the air
+
+**Bombers** come in wedges you can count from the ground: seven in a V, eleven in an arrowhead, thirteen in three stepped Vs, a hundred and fifty metres and more from wing to wing. A four-engined heavy leads the big ones, and fighters fly escort.
+
+**Fighters** come as squadrons, and each kind fights its own way. Lose the leader and the next in line takes over.
+
+| Squadron | Flies | What it does |
+|---|---|---|
+| Patrol | Fighters | Holds a wedge over the front until it meets somebody, then breaks to fight |
+| Circus | Triplanes | A wheeling dogfight at close range |
+| Hunters | Interceptors | Wait high above, dive once, fire, and climb away |
+| Escort | Fighters | Stay with the bombers and turn on whoever comes near |
+| Strike | Heavy fighters | Straight passes with cannon, a gunner looking backwards |
+| Rockets | Rocket fighters | A salvo from a distance, then gone |
+
+**The flying citadel Hollow King** is 524 m from wing to wing and 345 m long, held up by ten engines. It carries gun turrets, heavy flak and a hangar. Every engine you shoot away costs it height, speed and life; the hull is solid, so fly round it.
+
+## On the ground
+
+Every half minute or so something new is sent forward, by either side: a land cruiser with a deck full of turrets, the great wheel that rolls over trenches, columns of armoured cars and flak lorries, a siege howitzer named Sleeping Abbot, a battery of rocket racks, armoured attackers down on the deck.
 
 ## Your battalion
 
@@ -134,7 +165,7 @@ Shore batteries, depots, masts, headquarters, command posts and the fortress sta
 
 A campaign mission lasts about fifteen minutes at most. Every stage has a clock under its title. Finish in time and every second left is worth points and resonance. Let it run out and you pay: trenches are lost, an enemy offensive starts and mages arrive. Miss it a second time and the stage counts as failed; miss the last one three times and the front is broken.
 
-Hard targets pay at once: barrier, aether and some health, resonance, and half a minute or so of half again the firepower. The railway gun, the fortress, Rook, the airship and the armoured train pay most.
+Hard targets pay at once: barrier, aether and some health, resonance, and half a minute or so of half again the firepower. The railway gun, the fortress, Rook, the flying citadel, the land cruiser, the great wheel, the siege howitzer and the armoured train pay most.
 
 ### The men in it
 
