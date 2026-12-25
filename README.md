@@ -10,7 +10,7 @@ Original world, characters, art and music. Every mesh, texture and sound effect 
 
 ## Run
 
-**Windows:** [iron-vesper-15.exe](https://github.com/mokocchi7/iron-vesper/raw/main/iron-vesper-15.exe)   **Mac:** [IronVesper-mac.zip](https://github.com/mokocchi7/iron-vesper/raw/main/IronVesper-mac.zip)
+**Windows:** [iron-vesper-16.exe](https://github.com/mokocchi7/iron-vesper/raw/main/iron-vesper-16.exe)   **Mac:** [IronVesper-mac.zip](https://github.com/mokocchi7/iron-vesper/raw/main/IronVesper-mac.zip)
 
 Windows 10/11, 64-bit: double-click `iron-vesper.exe`. On the first start it installs itself to `%LOCALAPPDATA%\IronVesper` and puts an *Iron Vesper* shortcut on the desktop; after that the downloaded file can be deleted. The first seconds are spent generating the 10 x 10 km battlefield. The executable is not signed, so SmartScreen may ask: *More info > Run anyway*.
 
@@ -35,14 +35,11 @@ On Windows, each start looks for a newer version in https://github.com/mokocchi7
 | Mouse | Aim and steer |
 | W A S D | Fly |
 | Space / Left Ctrl (or Z) | Climb / dive |
-| Left Shift | Afterburn: a flash and a kick at the start, a hot trail and a gold speed reading while it burns |
+| Left Shift | Afterburn, as long as you like: it costs nothing. 330 m/s against 105 m/s without it |
 | Left mouse | Needles, rapid fire, 1.2 km |
 | Right mouse, hold and release | Longshot: the rings become a scope, two seconds of focus, then release for a piercing round that reaches 4.8 km and wrecks a wide circle where it lands. Two seconds of rest between shots. The mages of your flight aim with you and fire at the same spot |
-| F or middle mouse, hold and release | Lock targets, release homing seekers |
-| Q / E | Snap dash: a dead stop against your line of sight, then an instant launch where you look, briefly untouchable |
-| V | Sabre rush at the target in front |
-| X | Phantom, a decoy that draws fire |
-| G | Veil: her coat takes the colours of the ground, see *Hiding* |
+| Q / E | Snap dash, the escape: a dead stop, then a launch left or right of your line of sight, briefly untouchable. Free. It leaves a phantom behind that draws fire for three seconds |
+| V | Sabre rush, the attack: up to 700 m straight at the target, through its shield, then on to the next, four at most. Two seekers go out with it |
 | C | Overclock, slows the world |
 | R | Sunfall, at full resonance: four spoken verses, one magic circle to each verse, drawn on the beat while the view draws back; then one long-range shot that splits into 32 shards while its core detonates over the target |
 | Tab | Switch target |
@@ -64,6 +61,27 @@ Near misses and hits fill **resonance**, which Sunfall spends completely; it fil
 **Bomber raids** come about every fifty seconds. The alarm counts down for some 35 seconds with their number and height; then everything under their path is carpeted, your own trench included. Shoot them down first, or get out from under them.
 
 Flak bursts anywhere from about 250 m to 3000 m. Four skies: Last Light, Cold Morning, Stormfront, Night Raid. At night both sides fire coloured tracers (red enemy, green friendly), parachute flares light the trenches and searchlights hunt for you.
+
+### Reach of every unit
+
+| Unit | Against you | Other targets |
+|---|---|---|
+| Rifles | 640 m, up to 460 m high | the other trench |
+| Machine gun nest | 1250 m, up to 900 m high | infantry |
+| Flak gun | 4300 m, only above 220 m | |
+| Flak carrier | 1400 m | |
+| Tank | gun 1700 m, machine guns 750 m | 3200 m on the ground |
+| Gun truck | 620 m | |
+| Armoured train | turrets 1700 m, flak wagon 1000 m | 3200 m on the ground |
+| Fighter | fires inside 720 m, hunts from 2600 m | |
+| Heavy bomber | gunners 800 to 900 m | bombs what lies below |
+| Dive bomber | rear gun 500 m | |
+| Airship | turrets 1500 m, flak 2400 m | |
+| Aerial mage, Rook | 1100 m, heavy hex 700 m, hunt from 4500 m | |
+| Command post | 800 m | |
+| Fortress | machine guns 1000 m, flak 2400 m | |
+| Field gun, railway gun, shore battery | do not aim at you, but the blast hurts | trenches and ships |
+| **You** | needles 1200 m, seekers 1000 m, sabre rush 700 m, longshot 4800 m | |
 
 ## Your battalion
 
@@ -108,6 +126,16 @@ Tanks attack in platoons of four or five with infantry behind them, a flak carri
 
 Your fortress in the rear is safe ground: fly low over the yard and barrier, body and aether come back and the battalion takes replacements. Command posts behind both lines do the same on a small scale. Destroy an enemy post and its attacks are delayed; destroy their fortress and the front opens.
 
+### Shields and cellars
+
+Shore batteries, depots, masts, headquarters, command posts and the fortress stand under a magic shield that has to be broken first and grows back when you leave it alone. Hit one and the mages inside come out after you: one or two from a small post, up to four from the fortress.
+
+### Time and price
+
+A campaign mission lasts about fifteen minutes at most. Every stage has a clock under its title. Finish in time and every second left is worth points and resonance. Let it run out and you pay: trenches are lost, an enemy offensive starts and mages arrive. Miss it a second time and the stage counts as failed; miss the last one three times and the front is broken.
+
+Hard targets pay at once: barrier, aether and some health, resonance, and half a minute or so of half again the firepower. The railway gun, the fortress, Rook, the airship and the armoured train pay most.
+
 ### The men in it
 
 About six hundred soldiers around you act on their own, in squads of nine.
@@ -127,7 +155,7 @@ Guns, tanks and batteries may stand under nets, and some are dummies of canvas a
 
 You can hide too, but they do not make it easy:
 
-- **G** raises the veil. It costs aether, more the faster you fly, and drops when you shoot.
+- The veil rises by itself when you fly low without afterburn and have not fired for a moment. It drops when you shoot, burn or climb.
 - The bar under the crosshair shows how far they are from finding you, or how close you are to losing them. Low, slow, among trees, in smoke, in snow or at night you are hard to see. Afterburn, height and gunfire give you away.
 - To lose pursuers, break their line of sight and stay out of it for about fifteen seconds. They keep shooting at the last place they saw you and search there.
 - Land and stand still with the veil up, and you put on a leaf cape, white in the snow and sand-coloured in the desert. Next to guns and tanks you are one more shape under a net, in a crowd of soldiers one more coat.
