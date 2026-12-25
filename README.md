@@ -10,7 +10,7 @@ Original world, characters, art and music. Every mesh, texture, sound and note i
 
 ## Run
 
-**Windows:** [iron-vesper-13.exe](https://github.com/mokocchi7/iron-vesper/raw/main/iron-vesper-13.exe)   **Mac:** [IronVesper-mac.zip](https://github.com/mokocchi7/iron-vesper/raw/main/IronVesper-mac.zip)
+**Windows:** [iron-vesper-14.exe](https://github.com/mokocchi7/iron-vesper/raw/main/iron-vesper-14.exe)   **Mac:** [IronVesper-mac.zip](https://github.com/mokocchi7/iron-vesper/raw/main/IronVesper-mac.zip)
 
 Windows 10/11, 64-bit: double-click `iron-vesper.exe`. On the first start it installs itself to `%LOCALAPPDATA%\IronVesper` and puts an *Iron Vesper* shortcut on the desktop; after that the downloaded file can be deleted. The first seconds are spent generating the 10 x 10 km battlefield. The executable is not signed, so SmartScreen may ask: *More info > Run anyway*.
 
@@ -35,7 +35,7 @@ On Windows, each start looks for a newer version in https://github.com/mokocchi7
 | Mouse | Aim and steer |
 | W A S D | Fly |
 | Space / Left Ctrl (or Z) | Climb / dive |
-| Left Shift | Afterburn |
+| Left Shift | Afterburn: a flash and a kick at the start, a hot trail and a gold speed reading while it burns |
 | Left mouse | Needles, rapid fire, 1.2 km |
 | Right mouse, hold and release | Longshot: the rings become a scope, two seconds of focus, then release for a piercing round that reaches 4.8 km and wrecks a wide circle where it lands. Two seconds of rest between shots. The mages of your flight aim with you and fire at the same spot |
 | F or middle mouse, hold and release | Lock targets, release homing seekers |
