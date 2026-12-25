@@ -10,7 +10,7 @@ Original world, characters, art and music. Every mesh, texture, sound and note i
 
 ## Run
 
-**Windows:** [iron-vesper-11.exe](https://github.com/mokocchi7/iron-vesper/raw/main/iron-vesper-11.exe)   **Mac:** [IronVesper-mac.zip](https://github.com/mokocchi7/iron-vesper/raw/main/IronVesper-mac.zip)
+**Windows:** [iron-vesper-12.exe](https://github.com/mokocchi7/iron-vesper/raw/main/iron-vesper-12.exe)   **Mac:** [IronVesper-mac.zip](https://github.com/mokocchi7/iron-vesper/raw/main/IronVesper-mac.zip)
 
 Windows 10/11, 64-bit: double-click `iron-vesper.exe`. On the first start it installs itself to `%LOCALAPPDATA%\IronVesper` and puts an *Iron Vesper* shortcut on the desktop; after that the downloaded file can be deleted. The first seconds are spent generating the 10 x 10 km battlefield. The executable is not signed, so SmartScreen may ask: *More info > Run anyway*.
 
@@ -36,8 +36,8 @@ On Windows, each start looks for a newer version in https://github.com/mokocchi7
 | W A S D | Fly |
 | Space / Left Ctrl (or Z) | Climb / dive |
 | Left Shift | Afterburn |
-| Left mouse | Needles, rapid fire |
-| Right mouse, hold and release | Longshot: the rings become a scope, steady for one second, release for a piercing 4000 m/s round |
+| Left mouse | Needles, rapid fire, 1.2 km |
+| Right mouse, hold and release | Longshot: the rings become a scope, steady for one second, release for a piercing 4000 m/s round that reaches 4.8 km |
 | F or middle mouse, hold and release | Lock targets, release homing seekers |
 | Q / E | Snap dash: a dead stop against your line of sight, then an instant launch where you look, briefly untouchable |
 | V | Sabre rush at the target in front |
@@ -72,7 +72,7 @@ When an observation balloon falls, the enemy's artillery along that stretch fire
 
 ## Theatres
 
-Pick one with *Theatre* in the menu. Each has its own ground, weather and objectives; the menu remembers which ones you have won.
+Leaving the menu opens the war map: the whole continent, the front across it, and every place you can be sent to. Pick a front with left and right, a sortie with up and down, and deploy. Each theatre has its own ground, weather and objectives; the menu remembers which ones you have won.
 
 | Theatre | Ground | Objectives |
 |---|---|---|
@@ -89,6 +89,21 @@ Pick one with *Theatre* in the menu. Each has its own ground, weather and object
 The war below is a real line that moves. The front is sixty-four sectors and about thirty-two kilometres long, each sector with six dug trenches in depth. You can fly along nearly all of it. A sector stays quiet until one side has the upper hand; then come a barrage, whistles and star shells (blue ours, red theirs), and a wave of infantry and tanks goes over the top behind smoke. It either breaks and runs home, or takes the trench: the men stay there, the flags change, guns that were overrun are lost, and the other side digs in one line back.
 
 Left alone the front swings to and fro. You decide where it breaks: every rifleman, tank, gun and nest you destroy counts in that sector, and so do missions and tanks that get past you. The map above the vitals shows enemy ground in red and ours in blue, the strip under it the whole front; the bar shows how likely the nearest assault is to succeed.
+
+### Tanks
+
+Tanks attack in platoons of four or five with infantry behind them, a flak carrier beside them and a heavy command tank in the lead. They crush wire and trench; a platoon nobody stops breaks the line. Front armour shrugs off needles: hit them from behind, from above, or with the Longshot. Without its command tank a platoon scatters. Their guns reach 2 km on the ground and 1 km against you.
+
+### Heavy weapons
+
+- **Old Thunder**, a railway gun far behind their line. A flash on the horizon, a whistle, and a red ring where the shell will land. Break the points on both sides and it cannot run; hit the ammunition wagon and it takes the gun with it.
+- **Armoured trains** of both sides roll up behind the front with turrets, flak wagons and troops for the next assault. Kill the locomotive and the train stands still; kill a wagon and everything behind it is lost.
+- **Dive bombers** pick one target and fall on it with the siren on. They are helpless while they pull out.
+- **Torpedo planes** come in ten metres above the water at the cruisers in The Narrows.
+
+### Headquarters
+
+Your fortress in the rear is safe ground: fly low over the yard and barrier, body and aether come back and the battalion takes replacements. Command posts behind both lines do the same on a small scale. Destroy an enemy post and its attacks are delayed; destroy their fortress and the front opens.
 
 ### The men in it
 
