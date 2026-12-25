@@ -10,7 +10,7 @@ Original world, characters, art and music. Every mesh, texture and sound effect 
 
 ## Run
 
-**Windows:** [iron-vesper-19.exe](https://github.com/mokocchi7/iron-vesper/raw/main/iron-vesper-19.exe)   **Mac:** [IronVesper-mac.zip](https://github.com/mokocchi7/iron-vesper/raw/main/IronVesper-mac.zip)
+**Windows:** [iron-vesper-20.exe](https://github.com/mokocchi7/iron-vesper/raw/main/iron-vesper-20.exe)   **Mac:** [IronVesper-mac.zip](https://github.com/mokocchi7/iron-vesper/raw/main/IronVesper-mac.zip)
 
 Windows 10/11, 64-bit: double-click `iron-vesper.exe`. On the first start it installs itself to `%LOCALAPPDATA%\IronVesper` and puts an *Iron Vesper* shortcut on the desktop; after that the downloaded file can be deleted. The first seconds are spent generating the 10 x 10 km battlefield. The executable is not signed, so SmartScreen may ask: *More info > Run anyway*.
 
@@ -39,7 +39,7 @@ On Windows, each start looks for a newer version in https://github.com/mokocchi7
 | Left mouse | Needles, 1.2 km: every shot is one strong needle that flies true and five light ones that spread around it |
 | Right mouse, hold and release | Longshot: the rings become a scope, two seconds of focus, then release for a piercing round that reaches 4.8 km and wrecks a wide circle where it lands. Two seconds of rest between shots. The mages of your flight aim with you and fire at the same spot |
 | Q / E | Snap dash, the escape: a dead stop, then a launch left or right of your line of sight, briefly untouchable. Free. It leaves a phantom behind that draws fire for three seconds |
-| V | Sabre rush, the attack: a breath of wind-up, then up to 520 m straight at the marked aircraft or mage and through it, and on to one more within 240 m. The cut opens a beat later. It does nothing to ground units, and **your barrier is down** from the start of the rush until two seconds after it. Three seconds between rushes, counted down over the key |
+| V | Sabre rush, the attack: a breath of wind-up, then up to 520 m straight at the marked aircraft or mage and through it, and on to one more within 240 m. The cut opens a beat later. It does nothing to ground units, and **your barrier is down** from the start of the rush until seven seconds after it. Seven seconds between rushes, counted down over the key. Two separate upgrades, Rebound and Rhythm, bring each of them down to three |
 | R | Sunfall, at full resonance: four spoken verses, one magic circle to each verse, drawn on the beat while the view draws back; then one long-range shot that splits into 32 shards while its core detonates over the target |
 | Tab | Switch target |
 | Esc / F11 | Pause / fullscreen |
@@ -163,7 +163,9 @@ Winning each front once on Officer is not enough from Ashen City on: go back and
 | Winning a front | 5 to 11, more on later fronts |
 | Winning it for the first time on each difficulty | 4, 8, 12, 16 |
 
-Medals are yours the moment you earn them, defeat costs none. Spend them under **Upgrades**, in the menu or after a battle: twelve upgrades in four branches (arms, barrier, flight, command), four levels each for 3, 5, 8 and 12 medals. The second level needs 2 stars, the third 7, the fourth 14. Selling one back returns the full price, so try things out.
+Medals are yours the moment you earn them, defeat costs none. Spend them under **Upgrades**, in the menu or after a battle: fourteen upgrades in four branches (arms, barrier, flight, command), four levels each for 3, 5, 8 and 12 medals (Rebound and Rhythm cost one less). The second level needs 2 stars, the third 7, the fourth 14. Selling one back returns the full price, so try things out.
+
+Wings and Lift start her slower than she can be: top speed goes from 1070 to 1540 km/h, climbing from 60 to 120 percent of level speed.
 
 The gear on her back shows what you bought: arms add blades of light to the ring, barrier adds hexagonal plates, flight adds vanes at the sides, command adds lamps. It folds back when she flies fast.
 
