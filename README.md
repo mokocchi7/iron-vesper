@@ -10,7 +10,7 @@ Original world, characters, art and music. Every mesh, texture and sound effect 
 
 ## Run
 
-**Windows:** [iron-vesper-20.exe](https://github.com/mokocchi7/iron-vesper/raw/main/iron-vesper-20.exe)   **Mac:** [IronVesper-mac.zip](https://github.com/mokocchi7/iron-vesper/raw/main/IronVesper-mac.zip)
+**Windows:** [iron-vesper-21.exe](https://github.com/mokocchi7/iron-vesper/raw/main/iron-vesper-21.exe)   **Mac:** [IronVesper-mac.zip](https://github.com/mokocchi7/iron-vesper/raw/main/IronVesper-mac.zip)
 
 Windows 10/11, 64-bit: double-click `iron-vesper.exe`. On the first start it installs itself to `%LOCALAPPDATA%\IronVesper` and puts an *Iron Vesper* shortcut on the desktop; after that the downloaded file can be deleted. The first seconds are spent generating the 10 x 10 km battlefield. The executable is not signed, so SmartScreen may ask: *More info > Run anyway*.
 
@@ -163,7 +163,16 @@ Winning each front once on Officer is not enough from Ashen City on: go back and
 | Winning a front | 5 to 11, more on later fronts |
 | Winning it for the first time on each difficulty | 4, 8, 12, 16 |
 
-Medals are yours the moment you earn them, defeat costs none. Spend them under **Upgrades**, in the menu or after a battle: fourteen upgrades in four branches (arms, barrier, flight, command), four levels each for 3, 5, 8 and 12 medals (Rebound and Rhythm cost one less). The second level needs 2 stars, the third 7, the fourth 14. Selling one back returns the full price, so try things out.
+Medals are yours the moment you earn them, defeat costs none. Spend them under **Upgrades**, in the menu or after a battle: forty-two upgrades on four pages, one column for every weapon and every skill, four levels each. The first fourteen cost 3, 5, 8 and 12 medals, the finer ones one less per level (and so do Rebound and Rhythm). The second level needs 2 stars, the third 7, the fourth 14. Selling one back returns the full price, so try things out.
+
+| Page | Columns |
+| --- | --- |
+| Weapons | Needles (damage, range, number per burst), longshot (focus, burst, pause), sabre (reach, rhythm, damage), Sunfall (charge, shards, radius) |
+| Barrier and body | Barrier (strength, mending, recovery), without it (rebound, last ward), body (endurance, health per kill, field dressing), aether (well, thrift, harvest) |
+| Flight and stealth | Speed (top speed, climb, handling), dash (recoil, thrust), phantom (length, pause), veil (leaf cape, ambush, ghost) |
+| Command | Battalion (replacements, volley, drill), fighters (ground crew, gunnery), staff (planning, second chance), spoils (fury, momentum) |
+
+**Last ward** takes one cannon hit for her while the barrier is down, then needs 120 to 45 seconds.
 
 Wings and Lift start her slower than she can be: top speed goes from 1070 to 1540 km/h, climbing from 60 to 120 percent of level speed.
 
