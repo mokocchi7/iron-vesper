@@ -10,7 +10,7 @@ Original world, characters, art and music. Every mesh, texture and sound effect 
 
 ## Run
 
-**Windows:** [iron-vesper-18.exe](https://github.com/mokocchi7/iron-vesper/raw/main/iron-vesper-18.exe)   **Mac:** [IronVesper-mac.zip](https://github.com/mokocchi7/iron-vesper/raw/main/IronVesper-mac.zip)
+**Windows:** [iron-vesper-19.exe](https://github.com/mokocchi7/iron-vesper/raw/main/iron-vesper-19.exe)   **Mac:** [IronVesper-mac.zip](https://github.com/mokocchi7/iron-vesper/raw/main/IronVesper-mac.zip)
 
 Windows 10/11, 64-bit: double-click `iron-vesper.exe`. On the first start it installs itself to `%LOCALAPPDATA%\IronVesper` and puts an *Iron Vesper* shortcut on the desktop; after that the downloaded file can be deleted. The first seconds are spent generating the 10 x 10 km battlefield. The executable is not signed, so SmartScreen may ask: *More info > Run anyway*.
 
@@ -36,7 +36,7 @@ On Windows, each start looks for a newer version in https://github.com/mokocchi7
 | W A S D | Fly |
 | Space / Left Ctrl (or Z) | Climb / dive |
 | Left Shift | Afterburn, as long as you like: it costs nothing. 330 m/s against 105 m/s without it |
-| Left mouse | Needles, rapid fire, 1.2 km |
+| Left mouse | Needles, 1.2 km: every shot is one strong needle that flies true and five light ones that spread around it |
 | Right mouse, hold and release | Longshot: the rings become a scope, two seconds of focus, then release for a piercing round that reaches 4.8 km and wrecks a wide circle where it lands. Two seconds of rest between shots. The mages of your flight aim with you and fire at the same spot |
 | Q / E | Snap dash, the escape: a dead stop, then a launch left or right of your line of sight, briefly untouchable. Free. It leaves a phantom behind that draws fire for three seconds |
 | V | Sabre rush, the attack: a breath of wind-up, then up to 520 m straight at the marked aircraft or mage and through it, and on to one more within 240 m. The cut opens a beat later. It does nothing to ground units, and **your barrier is down** from the start of the rush until two seconds after it. Three seconds between rushes, counted down over the key |
@@ -138,7 +138,21 @@ Leaving the menu opens the war map: the whole continent, the front across it, an
 
 ### Which front opens when
 
-The Long Line is open from the start. Each front you win opens the next, in this order: The Long Line, White Pass, Grey Fjord, Ashen City, Sea of Dust, Blackwood, The Narrows. Each hits a little harder than the one before; the red bars on the war map show it. Fronts you have already fought on stay open. You can start again from any stage you have reached.
+Every front is meant to be won more than once. Each has four difficulties, and each one won there is worth a star: Recruit 1, Officer 2, Ace 3, Iron 4 stars for that front, 28 in all. Recruit and Officer are open at once; winning on Officer opens Ace, winning on Ace opens Iron. A star counts when the whole front was fought at that difficulty, and each difficulty keeps its own progress.
+
+A new front opens when the one before it is won and you hold enough stars:
+
+| Front | Stars needed |
+|---|---|
+| The Long Line | 0 |
+| White Pass | 1 |
+| Grey Fjord | 4 |
+| Ashen City | 7 |
+| Sea of Dust | 10 |
+| Blackwood | 13 |
+| The Narrows | 16 |
+
+Winning each front once on Officer is not enough from Ashen City on: go back and win an earlier one harder. Choose the difficulty on the war map with Tab or a click. Harder means more enemy damage, one or two more fighters in every wave and shorter clocks; Recruit has longer ones. Fronts you have already fought on stay open.
 
 ### Medals and upgrades
 
@@ -149,7 +163,9 @@ The Long Line is open from the start. Each front you win opens the next, in this
 | Winning a front | 5 to 11, more on later fronts |
 | Winning it for the first time on each difficulty | 4, 8, 12, 16 |
 
-Medals are yours the moment you earn them, defeat costs none. Spend them under **Upgrades**, in the menu or after a battle: twelve upgrades in four branches (arms, barrier, flight, command), three levels each for 3, 5 and 8 medals. The second level needs one front won, the third three. Selling one back returns the full price, so try things out.
+Medals are yours the moment you earn them, defeat costs none. Spend them under **Upgrades**, in the menu or after a battle: twelve upgrades in four branches (arms, barrier, flight, command), four levels each for 3, 5, 8 and 12 medals. The second level needs 2 stars, the third 7, the fourth 14. Selling one back returns the full price, so try things out.
+
+The gear on her back shows what you bought: arms add blades of light to the ring, barrier adds hexagonal plates, flight adds vanes at the sides, command adds lamps. It folds back when she flies fast.
 
 When a battle ends, the report says first why: what hit you and whether your barrier was up, or which order ran out of time and how many targets were left.
 
