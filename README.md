@@ -10,7 +10,7 @@ Original world, characters, art and music. Every mesh, texture and sound effect 
 
 ## Run
 
-**Windows:** [iron-vesper-21.exe](https://github.com/mokocchi7/iron-vesper/raw/main/iron-vesper-21.exe)   **Mac:** [IronVesper-mac.zip](https://github.com/mokocchi7/iron-vesper/raw/main/IronVesper-mac.zip)
+**Windows:** [iron-vesper-22.exe](https://github.com/mokocchi7/iron-vesper/raw/main/iron-vesper-22.exe)   **Mac:** [IronVesper-mac.zip](https://github.com/mokocchi7/iron-vesper/raw/main/IronVesper-mac.zip)
 
 Windows 10/11, 64-bit: double-click `iron-vesper.exe`. On the first start it installs itself to `%LOCALAPPDATA%\IronVesper` and puts an *Iron Vesper* shortcut on the desktop; after that the downloaded file can be deleted. The first seconds are spent generating the 10 x 10 km battlefield. The executable is not signed, so SmartScreen may ask: *More info > Run anyway*.
 
@@ -135,10 +135,20 @@ Leaving the menu opens the war map: the whole continent, the front across it, an
 | Sea of Dust | Dunes, mesas, palms | Stop a supply column, tell real tanks from canvas ones, wreck the airfield |
 | The Narrows | A strait between green hills | Silence the coastal forts and hidden guns before six cruisers sail into range, then bring at least three through |
 | Blackwood | Lakes and deep woods at night | Cross their lines unseen, destroy the headquarters, get home with everyone after you |
+| Helvane Cantons | Snowbound mountains of a neutral country | Overrun the border posts, break five mountain forts, open the pass road |
+| Montclair | The enemy's capital at night, windows lit | Ride a rocket over the front, silence the flak, burn the depots and the army headquarters, shake off the pursuit |
+| The Long Retreat | Farmland in the rain | Stop two tank platoons while the front gives way, bring the truck columns home, hold as the rearguard |
+| The New Line | Forest | Guard the engineers at five strongpoints, hold through the storm, stop the last armoured assault |
+
+### How the war changes the map
+
+The map follows what you do. Fronts you win bulge forward in gold; fronts where you are beaten sag back in red. Two countries try to stay out of it: Helvane sits on the only road round the enemy's flank, so in the end you are ordered to take it, and that brings neutral Serraval into the war against you. After the raid Montclair keeps burning, after the retreat the western front is lost and stays lost, and the new line is drawn behind it. Zoom in for provinces, roads, airfields, depots, batteries and headquarters. The war diary beside the map keeps the dates.
+
+The last four are a story, and it is not one you can win outright. You can win every battle in it; the war is larger than one mage. Its last three chapters stay classified until you reach them.
 
 ### Which front opens when
 
-Every front is meant to be won more than once. Each has four difficulties, and each one won there is worth a star: Recruit 1, Officer 2, Ace 3, Iron 4 stars for that front, 28 in all. Recruit and Officer are open at once; winning on Officer opens Ace, winning on Ace opens Iron. A star counts when the whole front was fought at that difficulty, and each difficulty keeps its own progress.
+Every front is meant to be won more than once. Each has four difficulties, and each one won there is worth a star: Recruit 1, Officer 2, Ace 3, Iron 4 stars for that front, 44 in all. Recruit and Officer are open at once; winning on Officer opens Ace, winning on Ace opens Iron. A star counts when the whole front was fought at that difficulty, and each difficulty keeps its own progress.
 
 A new front opens when the one before it is won and you hold enough stars:
 
@@ -151,6 +161,10 @@ A new front opens when the one before it is won and you hold enough stars:
 | Sea of Dust | 10 |
 | Blackwood | 13 |
 | The Narrows | 16 |
+| Helvane Cantons | 18 |
+| Montclair | 20 |
+| The Long Retreat | 22 |
+| The New Line | 24 |
 
 Winning each front once on Officer is not enough from Ashen City on: go back and win an earlier one harder. Choose the difficulty on the war map with Tab or a click. Harder means more enemy damage, one or two more fighters in every wave and shorter clocks; Recruit has longer ones. Fronts you have already fought on stay open.
 
