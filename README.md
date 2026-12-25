@@ -10,7 +10,7 @@ Original world, characters, art and music. Every mesh, texture, sound and note i
 
 ## Run
 
-**Windows:** [iron-vesper-12.exe](https://github.com/mokocchi7/iron-vesper/raw/main/iron-vesper-12.exe)   **Mac:** [IronVesper-mac.zip](https://github.com/mokocchi7/iron-vesper/raw/main/IronVesper-mac.zip)
+**Windows:** [iron-vesper-13.exe](https://github.com/mokocchi7/iron-vesper/raw/main/iron-vesper-13.exe)   **Mac:** [IronVesper-mac.zip](https://github.com/mokocchi7/iron-vesper/raw/main/IronVesper-mac.zip)
 
 Windows 10/11, 64-bit: double-click `iron-vesper.exe`. On the first start it installs itself to `%LOCALAPPDATA%\IronVesper` and puts an *Iron Vesper* shortcut on the desktop; after that the downloaded file can be deleted. The first seconds are spent generating the 10 x 10 km battlefield. The executable is not signed, so SmartScreen may ask: *More info > Run anyway*.
 
@@ -37,7 +37,7 @@ On Windows, each start looks for a newer version in https://github.com/mokocchi7
 | Space / Left Ctrl (or Z) | Climb / dive |
 | Left Shift | Afterburn |
 | Left mouse | Needles, rapid fire, 1.2 km |
-| Right mouse, hold and release | Longshot: the rings become a scope, steady for one second, release for a piercing 4000 m/s round that reaches 4.8 km |
+| Right mouse, hold and release | Longshot: the rings become a scope, two seconds of focus, then release for a piercing round that reaches 4.8 km and wrecks a wide circle where it lands. Two seconds of rest between shots. The mages of your flight aim with you and fire at the same spot |
 | F or middle mouse, hold and release | Lock targets, release homing seekers |
 | Q / E | Snap dash: a dead stop against your line of sight, then an instant launch where you look, briefly untouchable |
 | V | Sabre rush at the target in front |
@@ -52,19 +52,22 @@ Near misses and hits fill **resonance**, which Sunfall spends completely; it fil
 
 ## Who fights where
 
-| Altitude | Threat |
-|---|---|
-| 0 - 400 m | Rifles, machine guns, tanks |
-| 400 - 900 m | Machine guns, spotter planes, balloons |
-| 900 - 2150 m | Fighters, flak |
-| 2150 - 3000 m | Enemy aerial mages, bombers, the airship |
-| 3000 m + | Thin air: aether returns slowly |
+| Altitude | Who can hurt you | What it is good for |
+|---|---|---|
+| 0 - 400 m | Rifles, machine guns, tank guns | Cover, ambushes, breaking an assault by hand |
+| 400 - 1000 m | Machine guns, spotter planes, balloons | Blinding their artillery |
+| 1000 - 2000 m | Fighters, flak | Longshot over the whole line |
+| 2000 - 2650 m | Enemy aerial mages | Protecting everything below |
+| 2650 - 3100 m | Heavy bombers and their gunners | Stopping a raid before it drops |
+| 3100 - 3640 m | Nobody, but thin air: aether returns slowly | Diving on the bombers |
+
+**Bomber raids** come about every fifty seconds. The alarm counts down for some 35 seconds with their number and height; then everything under their path is carpeted, your own trench included. Shoot them down first, or get out from under them.
 
 Flak bursts anywhere from about 250 m to 3000 m. Four skies: Last Light, Cold Morning, Stormfront, Night Raid. At night both sides fire coloured tracers (red enemy, green friendly), parachute flares light the trenches and searchlights hunt for you.
 
 ## Your battalion
 
-Eleven aerial mages fly with you, two platoons in echelon off your shoulders; 36 is full strength. They attack what you attack, all together; every third one covers you and the others. Losses are replaced from the other companies while there is anyone left, and the wounded come back slowly. The strength, a health bar for each mage and what they are doing stand at the top right.
+Six aerial mages fly with you; with you that is a flight of seven. They attack what you attack, cover each other, and take the longshot with you. Three companies of twelve have duties of their own along the front, air cover, trench assault, battery raids or bomber escort; the list at the top right shows each company, its strength and what it is doing. Losses in your flight are replaced from the companies while there is anyone left.
 
 Fighters do not follow you. Three flights of four have their own sorties: bomber escort, interception, balloon hunt, ground attack. Every finished sortie pushes the front forward.
 
@@ -72,7 +75,7 @@ When an observation balloon falls, the enemy's artillery along that stretch fire
 
 ## Theatres
 
-Leaving the menu opens the war map: the whole continent, the front across it, and every place you can be sent to. Pick a front with left and right, a sortie with up and down, and deploy. Each theatre has its own ground, weather and objectives; the menu remembers which ones you have won.
+Leaving the menu opens the war map: the whole continent, the front across it, and every place you can be sent to. The Empire stands in the middle, at war with its neighbours on every side at once. Zoom with the wheel, drag to move, click a front or use left and right, pick a sortie with up and down, and deploy. Ground you win stays won: the old front stays on the map as a gold line, and the panel counts the kilometres that are yours. Each theatre has its own ground, weather and objectives; the menu remembers which ones you have won.
 
 | Theatre | Ground | Objectives |
 |---|---|---|
@@ -92,7 +95,7 @@ Left alone the front swings to and fro. You decide where it breaks: every riflem
 
 ### Tanks
 
-Tanks attack in platoons of four or five with infantry behind them, a flak carrier beside them and a heavy command tank in the lead. They crush wire and trench; a platoon nobody stops breaks the line. Front armour shrugs off needles: hit them from behind, from above, or with the Longshot. Without its command tank a platoon scatters. Their guns reach 2 km on the ground and 1 km against you.
+Tanks attack in platoons of four or five with infantry behind them, a flak carrier beside them and a heavy command tank in the lead. They crush wire and trench; a platoon nobody stops breaks the line. Front armour shrugs off needles: hit them from behind, from above, or with the Longshot. Without its command tank a platoon scatters. Their guns reach 3.2 km on the ground and 1.7 km against you.
 
 ### Heavy weapons
 
@@ -116,7 +119,7 @@ About six hundred soldiers around you act on their own, in squads of nine.
 
 ## Low flying
 
-Below the treetops Vesper steers round trunks, chimneys, poles, vehicles and rising ground by herself and **does not lose speed**. You keep choosing the direction. Every obstacle passed within arm's reach at speed feeds resonance, and ten in a row pay a bonus.
+Below the rooftops Vesper steers round houses, trunks, chimneys, poles, vehicles and rising ground by herself and **does not lose speed**. You keep choosing the direction: she leans past a wall sideways, a boot on the brickwork, instead of being thrown over the roof. Every obstacle passed within arm's reach at speed feeds resonance, and ten in a row pay a bonus.
 
 ## Hiding
 
@@ -131,21 +134,13 @@ You can hide too, but they do not make it easy:
 
 ## Heat, fan noise and speed
 
-*Power* in the menu decides how hard the graphics chip works:
+There is nothing to set. The game holds a steady rate of about 60 fps, in step with the screen: a whole fraction of its refresh rate, so 60 on a 60, 120 or 240 Hz screen, 72 on 144 Hz, 55 on 165 Hz. The pause menu runs at 30 fps and the window in the background at 15 fps.
 
-| Power | Frame rate | Internal resolution |
-|---|---|---|
-| Cool (default) | limited to about 60 fps, in step with the screen | up to 67% (70% on Extreme) |
-| Balanced | limited to about 60 fps, in step with the screen | up to 100% |
-| Maximum | as fast as the screen refreshes | up to 100% |
+It draws fewer pixels than the screen has and rebuilds the full picture from the last frames. Resolution and detail follow the graphics chip by themselves: when a frame takes too long they drop, and they rise again when there is time to spare.
 
-"In step with the screen" means a whole fraction of its refresh rate: 60 on a 60, 120 or 240 Hz screen, 72 on 144 Hz, 55 on 165 Hz. The pause menu runs at 30 fps and the window in the background at 15 fps in every mode.
+*Show FPS* adds a line at the top right: frame rate, GPU time per frame, internal resolution, the detail level the game has chosen, and what the GPU time was spent on: `world` (ground, people, planes, shadows), `cloud` (clouds and putting the picture together), `fx` (magic, bullets, explosions), `post` (rebuilding the picture, glow, colour, sharpening).
 
-The game draws fewer pixels than the screen has and rebuilds the full picture from the last frames, so a percentage below 100 is normal and intended. When a frame takes too long the resolution drops, down to 50%, and rises again as soon as there is time to spare.
-
-*Show FPS* adds a line at the top right: frame rate, GPU time per frame, internal resolution, *Graphics* / *Power*, and what the GPU time was spent on: `world` (ground, people, planes, shadows), `cloud` (clouds and putting the picture together), `fx` (magic, bullets, explosions), `post` (rebuilding the picture, glow, colour, sharpening).
-
-If it still runs slowly, set *Graphics* to Low, which also shortens the grass radius and simplifies the clouds, and plug in the charger. To force a backend, start it with `WGPU_BACKEND=dx12` or `WGPU_BACKEND=vulkan`.
+If it still runs slowly, plug in the charger. To force a backend, start it with `WGPU_BACKEND=dx12` or `WGPU_BACKEND=vulkan`.
 
 ## Licences
 
